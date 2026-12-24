@@ -5,7 +5,7 @@ import java.util.List;
 
 public class ThreeSumOptimal {
     // Problem Description :- Three Sum Optimal Solution Approach (Using Two Pointer Approach).
-    // Time Complexity :- O(N)
+    // Time Complexity :- O(N * log(N))
     // Space Complexity :- 
     public static List<List<Integer>> threeSumOptimal(int[] newArr, int num){
         List<List<Integer>> newList = new ArrayList<>();
