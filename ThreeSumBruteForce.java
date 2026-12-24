@@ -7,6 +7,8 @@ import java.util.Set;
 
 public class ThreeSumBruteForce {
     // Problem Description :- Three Sum Brute Force Solution Approach.
+    // Time Complexity :- O(N)*O(N)*O(N)
+    // Space Complexity :- O(N)*O(N)
     public static List<List> threesum(int newArr[], int num){
         Set<List<Integer>> newSet = new HashSet<>();
         for(int i=0; i<num; i++){
