@@ -1,3 +1,4 @@
+package ArrayQuestions;
 public class RearrangeElement{
     //Problem Description :- Rearranging Array Element (Brute Force Solution Approach).
     public static void rearrange(int[] newArr){

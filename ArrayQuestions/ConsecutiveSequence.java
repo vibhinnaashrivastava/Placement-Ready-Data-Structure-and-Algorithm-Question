@@ -1,3 +1,4 @@
+package ArrayQuestions;
 public class ConsecutiveSequence {
     // Problem Description :- Longest Consecutive Sequence in Array (Brute Fore Solution Approach).
     public static boolean linearSearch(int[] newArr, int sum){

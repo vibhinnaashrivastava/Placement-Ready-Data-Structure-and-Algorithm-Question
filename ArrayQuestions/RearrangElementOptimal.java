@@ -1,3 +1,4 @@
+package ArrayQuestions;
 public class RearrangElementOptimal {
     //Problem Description :- Rearrange the Array Element (Optimal Solution Approach).
     public static void rearrange(int[] newArr){

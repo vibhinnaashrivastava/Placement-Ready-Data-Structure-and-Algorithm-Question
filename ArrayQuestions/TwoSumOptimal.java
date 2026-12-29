@@ -1,3 +1,4 @@
+package ArrayQuestions;
 public class TwoSumOptimal {
     //Problem Description :- Two Sum Optimal Solution Approach.
     public static Boolean twoSumOptimal(int[] newArr, int target){

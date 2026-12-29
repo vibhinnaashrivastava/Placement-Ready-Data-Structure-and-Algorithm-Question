@@ -1,3 +1,4 @@
+package ArrayQuestions;
 import java.util.HashMap;
 import java.util.Map;
 

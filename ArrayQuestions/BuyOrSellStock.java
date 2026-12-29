@@ -1,3 +1,4 @@
+package ArrayQuestions;
 public class BuyOrSellStock {
     //Problem Description :- Buy Or Sell Stock.
     public static void buyOrsell(int[] stockArr){

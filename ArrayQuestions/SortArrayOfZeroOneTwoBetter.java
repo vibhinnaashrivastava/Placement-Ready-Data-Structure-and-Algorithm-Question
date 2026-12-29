@@ -1,3 +1,4 @@
+package ArrayQuestions;
 public class SortArrayOfZeroOneTwoBetter {
     //Problem Description :- Sort Array of Zero's, One's or Two's (Better Solution Approach).
     public static void sortArray(int[] newArr){

@@ -1,3 +1,4 @@
+package ArrayQuestions;
 
 public class MaximumSubArraySumOptimal {
     //Problem Description :- Maximum SubArray Sum (Optimal Solution Approach).

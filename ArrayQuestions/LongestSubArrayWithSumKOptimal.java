@@ -1,3 +1,4 @@
+package ArrayQuestions;
 public class LongestSubArrayWithSumKOptimal{
     // Problem Description :- Longest SubArray With Sum K (Optimal Approach).
     public static int longestSubArray(int[] newArr, int valueSum){

@@ -1,3 +1,4 @@
+package ArrayQuestions;
 public class SortArrayOfZeroOneTwoOptimal {
     //Problem Description :- Sort Array of Zero's, One's or Two's (Optimal Solution Approach).
     //Important Note :- New Algorithm Introduces "DUTCH NORMAL FLAG ALGORITHM"
