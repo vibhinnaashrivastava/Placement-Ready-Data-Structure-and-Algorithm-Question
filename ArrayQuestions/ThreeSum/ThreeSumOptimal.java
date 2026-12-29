@@ -1,4 +1,4 @@
-package ArrayQuestions;
+package ArrayQuestions.ThreeSum;
 
 import java.util.ArrayList;
 import java.util.Arrays;

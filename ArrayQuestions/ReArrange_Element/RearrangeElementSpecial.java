@@ -1,4 +1,4 @@
-package ArrayQuestions;
+package ArrayQuestions.ReArrange_Element;
 public class RearrangeElementSpecial {
     //Problem Description :- Rearrange Array Element when Number of Positive Element is not equals to the Number of Negative Element and Vice Versa. 
     public static void rearrangeElements(int[] newArr, int size, int negativeCount, int positiveCount){

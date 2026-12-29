@@ -1,4 +1,4 @@
-package ArrayQuestions;
+package ArrayQuestions.Leaders_In_Array;
 
 import java.util.ArrayList;
 

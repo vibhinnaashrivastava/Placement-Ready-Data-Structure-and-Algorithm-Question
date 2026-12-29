@@ -1,4 +1,4 @@
-package ArrayQuestions;
+package ArrayQuestions.Longest_SubArray_With_Sum_K;
 import java.util.HashMap;
 import java.util.Map;
 

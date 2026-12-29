@@ -1,4 +1,4 @@
-package ArrayQuestions;
+package ArrayQuestions.Longest_SubArray_With_Sum_K;
 public class LongestSubArrayWithSumKOptimal{
     // Problem Description :- Longest SubArray With Sum K (Optimal Approach).
     public static int longestSubArray(int[] newArr, int valueSum){

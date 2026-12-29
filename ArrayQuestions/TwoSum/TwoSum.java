@@ -1,4 +1,4 @@
-package ArrayQuestions;
+package ArrayQuestions.TwoSum;
 public class TwoSum {
     //Problem Description :- Two Sum Problem (Brute Force Approach).
     public static Boolean twoSumBrute(int[] newArr, int target){

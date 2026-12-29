@@ -1,4 +1,4 @@
-package ArrayQuestions;
+package ArrayQuestions.Maximum_SubArray_Sum;
 public class MaximumSubArraySum {
     //Problem Description :- Maximum SubArray Sum (Brute Force Solution Approach).
     public static int subarraySum(int[] newArr){

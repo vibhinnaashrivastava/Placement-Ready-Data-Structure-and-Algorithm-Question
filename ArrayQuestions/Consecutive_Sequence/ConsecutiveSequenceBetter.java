@@ -1,4 +1,4 @@
-package ArrayQuestions;
+package ArrayQuestions.Consecutive_Sequence;
 public class ConsecutiveSequenceBetter {
     // Problem Description :- Longest Consecutive Sequence in Array (Better Solution Approach).
     public static void main(String[] args){

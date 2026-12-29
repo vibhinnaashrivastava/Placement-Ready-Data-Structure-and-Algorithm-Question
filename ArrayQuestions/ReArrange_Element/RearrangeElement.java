@@ -1,4 +1,4 @@
-package ArrayQuestions;
+package ArrayQuestions.ReArrange_Element;
 public class RearrangeElement{
     //Problem Description :- Rearranging Array Element (Brute Force Solution Approach).
     public static void rearrange(int[] newArr){

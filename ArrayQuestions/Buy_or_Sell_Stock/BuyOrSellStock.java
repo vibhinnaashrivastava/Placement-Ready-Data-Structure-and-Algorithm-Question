@@ -1,4 +1,4 @@
-package ArrayQuestions;
+package ArrayQuestions.Buy_or_Sell_Stock;
 public class BuyOrSellStock {
     //Problem Description :- Buy Or Sell Stock.
     public static void buyOrsell(int[] stockArr){

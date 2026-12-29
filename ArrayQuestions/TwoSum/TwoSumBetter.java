@@ -1,4 +1,4 @@
-package ArrayQuestions;
+package ArrayQuestions.TwoSum;
 
 import java.util.HashMap;
 import java.util.Map;

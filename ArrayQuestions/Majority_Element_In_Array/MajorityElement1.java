@@ -1,4 +1,4 @@
-package ArrayQuestions;
+package ArrayQuestions.Majority_Element_In_Array;
 public class MajorityElement1 {
     //Problem Description :- Majority Element in the Array (Appear more than (size/2) times) Brute Force Solution Approach.
     public static int majorityElement(int[] newArr){
