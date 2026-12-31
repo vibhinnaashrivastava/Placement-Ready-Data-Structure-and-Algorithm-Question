@@ -9,6 +9,7 @@ public class SearchElementRotatedArray {
             if(newArr[mid] == target){
                 return mid;
             }
+            // Case No. 01 :- Checking the left half is sorted or not
             if(newArr[low] <= newArr[mid]){
                 if(target >= newArr[low] && target < newArr[mid]){
                     high = mid-1;
@@ -17,6 +18,7 @@ public class SearchElementRotatedArray {
                     low = mid+1;
                 }
             }
+            // Case No. 02 :- Checking the right half is sorted or not.
             else{
                 if(target <= newArr[mid] && newArr[high] > target){
                     low = mid+1;
