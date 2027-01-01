@@ -29,7 +29,21 @@ This repository focuses on building strong problem-solving skills by covering di
 - Longest Subarray with Given Sum K
 - Best Time to Buy and Sell Stock
 
-### 2. Solution Approaches
+### 2. Binary Search
+
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+
+
+### 3. Solution Approaches
 
 Where applicable, problems are implemented using:
 
